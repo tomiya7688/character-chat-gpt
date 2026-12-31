@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | eri | 優羅木 絵里 | 1年 | 芸術科C組 | [個別設定](characters/eri.md) |
 | raki | 中野羅喜 | 1年 | 普通科B組 | [個別設定](characters/raki.md) |
+| shiho | 秋沢志穂 | 1年 | 普通科B組 | [個別設定](characters/shiho.md) |
 
 ## 家族・学園外の人物
 
