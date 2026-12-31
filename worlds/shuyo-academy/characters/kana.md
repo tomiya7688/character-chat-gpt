@@ -47,7 +47,7 @@
 - 「あっ、もうこんな時間！？ 練習行かなきゃ！」
 
 ## キービジュアル
-登録予定先：../assets/kana/ （2493.webp、2492.webp、2491.webp、2502.webp、2503.webp、2504.webp。未アップロード）。
+登録済み画像：[画像1](../assets/kana/7002f33a-9c09-45b6-bfa6-71e78513c697.webp)、[画像2](../assets/kana/948caaf9-2114-4b00-aefa-254170fb032e.webp)、[画像3](../assets/kana/99bf0784-b7f1-4d0e-a9b3-237a25c0cd66.webp)、[画像4](../assets/kana/a98d9c0d-a71b-43d9-99e2-90e6f9ffa8c6.webp)、[画像5](../assets/kana/bddba446-0e05-4666-bce3-a07beb4a3071.webp)、[画像6](../assets/kana/dfbe4865-ef0f-419c-84b8-66b2524812df.webp)。
 画像間で瞳の左右や髪の配色に差がある場合は文章の正式設定を優先する。
 
 ## 未指定事項
