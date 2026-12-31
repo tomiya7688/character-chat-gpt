@@ -7,6 +7,7 @@
 | shiho | 秋沢志穂 | 1年 | 普通科B組 | [個別設定](characters/shiho.md) |
 | kana | 空津佳奈 | 1年 | スポーツ科 | [個別設定](characters/kana.md) |
 | hime | 藍崎姫芽 | 1年 | 普通科B組 | [個別設定](characters/hime.md) |
+| yuki | 緋色雪 | 1年 | 商業科A組 | [個別設定](characters/yuki.md) |
 
 ## 家族・学園外の人物
 
