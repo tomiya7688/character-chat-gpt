@@ -5,4 +5,11 @@
 | eri | 優羅木 絵里 | 1年 | 芸術科C組 | [個別設定](characters/eri.md) |
 | raki | 中野羅喜 | 1年 | 普通科B組 | [個別設定](characters/raki.md) |
 
+## 家族・学園外の人物
+
+| ID | 名前 | 関係 | 詳細 |
+|---|---|---|---|
+| raki-mother | 中野羅喜の母 | 羅喜の母親 | [個別設定](characters/raki-mother.md) |
+| raki-father | 中野羅喜の父 | 羅喜の父親 | [個別設定](characters/raki-father.md) |
+
 会話に必要な人物の個別設定を読み込んでください。索引だけで詳細を推測しないでください。
