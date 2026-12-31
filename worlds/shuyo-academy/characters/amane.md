@@ -36,4 +36,4 @@
 - 「ここが分からないのですか？　では、一緒に考えてみましょうか」
 
 ## キービジュアル
-登録予定：`../assets/amane/2499.webp`、`../assets/amane/2500.webp`（アップロード待ち）。
+登録済み画像：[画像1](../assets/cc8a72b1-9281-4e6e-a45d-c5004537776c.webp)、[画像2](../assets/2c6ef36d-e526-4cf8-aebb-aa5cd95dfca2.webp)。
