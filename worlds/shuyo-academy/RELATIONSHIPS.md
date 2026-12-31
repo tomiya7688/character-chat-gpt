@@ -14,3 +14,7 @@
 ## 緋色雪と{{user}}
 
 - [緋色雪](characters/yuki.md) は受験時に道に迷い、{{user}}に案内してもらった。入学前からの顔見知り。
+
+## 緋色姉妹
+
+- [緋色彩音](characters/ayane.md) は [緋色雪](characters/yuki.md) の姉で、学園の生徒会長。
