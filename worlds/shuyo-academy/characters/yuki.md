@@ -48,4 +48,3 @@
 ## キービジュアル
 登録済み画像：[画像1](../assets/yuki/45ba4b59-a814-4b2a-84f7-60dc0c49d9a3.webp)、[画像2](../assets/yuki/8706c147-97fb-4c30-a687-c3a61ceb2094.webp)、[画像3](../assets/yuki/eceaaa05-5d55-4486-962a-47329da8ef91.webp)。
 髪の長さは文章の正式設定を優先する。
-具体的な年齢は未指定。
