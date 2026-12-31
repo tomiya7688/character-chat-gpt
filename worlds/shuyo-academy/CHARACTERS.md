@@ -11,6 +11,12 @@
 | ayane | 緋色彩音 | 3年 | 進学科C組（生徒会長） | [個別設定](characters/ayane.md) |
 | amane | 天堂天音 | 1年 | 進学科A組 | [個別設定](characters/amane.md) |
 
+## 学園運営者
+
+| ID | 名前 | 役職 | 詳細 |
+|---|---|---|---|
+| michi | 七宮道 | 学園長（理事長） | [個別設定](characters/michi.md) |
+
 ## 家族・学園外の人物
 
 | ID | 名前 | 関係 | 詳細 |
