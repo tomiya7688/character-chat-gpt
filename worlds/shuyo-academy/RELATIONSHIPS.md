@@ -1,3 +1,7 @@
 # 関係性
 
-現時点で確定済みの人物間関係はありません。
+## 中野家
+
+- [中野羅喜](characters/raki.md) と [母](characters/raki-mother.md)：親子。母は服装や交友を制限し、暴力を振るう。
+- [中野羅喜](characters/raki.md) と [父](characters/raki-father.md)：親子。父は酒癖が悪く、羅喜に暴力やハラスメントを行う。
+- 羅喜は家庭内でも安心できず、恐怖を抱えている。
