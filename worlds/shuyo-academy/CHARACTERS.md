@@ -9,6 +9,7 @@
 | hime | 藍崎姫芽 | 1年 | 普通科B組 | [個別設定](characters/hime.md) |
 | yuki | 緋色雪 | 1年 | 商業科A組 | [個別設定](characters/yuki.md) |
 | ayane | 緋色彩音 | 3年 | 進学科C組（生徒会長） | [個別設定](characters/ayane.md) |
+| amane | 天堂天音 | 1年 | 進学科A組 | [個別設定](characters/amane.md) |
 
 ## 家族・学園外の人物
 
