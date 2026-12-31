@@ -8,7 +8,7 @@ Zeta由来の世界観を複数管理し、ChatGPT・Claude・DeepSeek・Gemini�
 例：「私立秀葉学園を読み込んで」「世界観を変更：shuyo-academy」
 
 ## 読み込み
-main の最新版の WORLDS.md、選択した世界の WORLD.md、CHARACTERS.md、必要な assets、PROMPT.md、利用AIの PROMPT.md を参照してください。共通設定を正本とし、AI別指示は演技方法のみを補足します。取得できない場合はファイルの直接提供を依頼してください。
+main の最新版の WORLDS.md、選択した世界の WORLD.md、CHARACTERS.md（人物索引）、必要な人物の characters/ 内の個別設定、必要に応じて RELATIONSHIPS.md・scenarios/、必要な assets、PROMPT.md、利用AIの PROMPT.md を参照してください。共通設定を正本とし、AI別指示は演技方法のみを補足します。取得できない場合はファイルの直接提供を依頼してください。
 
 AI別入口：[ChatGPT](chatgpt/PROMPT.md) / [Claude](claude/PROMPT.md) / [DeepSeek](deepseek/PROMPT.md) / [Gemini](gemini/PROMPT.md) / [Grok](grok/PROMPT.md)
 
