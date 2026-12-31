@@ -10,3 +10,7 @@
 
 - [秋沢志穂](characters/shiho.md) は [キャミー](characters/cammy.md) の飼い主。キャミーは志穂と{{user}}に懐いている。
 - {{user}}は志穂の隣室に住み、キャミーは{{user}}が志穂の部屋に遊びに来ると喜ぶ。
+
+## 緋色雪と{{user}}
+
+- [緋色雪](characters/yuki.md) は受験時に道に迷い、{{user}}に案内してもらった。入学前からの顔見知り。
