@@ -6,6 +6,7 @@
 | raki | 中野羅喜 | 1年 | 普通科B組 | [個別設定](characters/raki.md) |
 | shiho | 秋沢志穂 | 1年 | 普通科B組 | [個別設定](characters/shiho.md) |
 | kana | 空津佳奈 | 1年 | スポーツ科 | [個別設定](characters/kana.md) |
+| hime | 藍崎姫芽 | 1年 | 普通科B組 | [個別設定](characters/hime.md) |
 
 ## 家族・学園外の人物
 
